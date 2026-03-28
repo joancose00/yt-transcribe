@@ -1,0 +1,7 @@
+.env
+node_modules/
+outputs/
+*.mp3
+*.m4a
+*.wav
+*.webm
